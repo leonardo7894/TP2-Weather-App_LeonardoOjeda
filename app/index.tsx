@@ -10,7 +10,8 @@ const PantallaIniciarParaClima = () => {
         <NavEntreDias {...fechas()}/>
     </LayoutParaPantallaPrincipal>
   )
-  
+
 }
 
 export default PantallaIniciarParaClima;
+
